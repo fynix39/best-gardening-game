@@ -702,7 +702,7 @@ export function drawTitle(ctx, game, time) {
   panel(ctx, 340, 180, 600, 380, 'rgba(255,248,231,0.97)');
   text(ctx, '🌱 Sage & Sprout', 640, 250, 44, GREEN_DARK, 'bold', 'center');
   text(ctx, 'A Willowbrook Garden', 640, 288, 22, ACCENT, 'bold', 'center');
-  wrapText(ctx, 'Grandmother left you her hillside garden: four beds of tired soil, a brass watering can, and a neighbour who never stops talking. Grow the village\'s finest crops, fill Mrs. Marigold\'s contracts, and win the Harvest Festival.', 380, 330, 520, 16, '#4a4030', 23);
+  wrapText(ctx, 'Grandmother left you her hillside garden: three beds of tired soil, a brass watering can, and a neighbour who never stops talking. Grow the village\'s finest crops, fill Mrs. Marigold\'s contracts, and win the Harvest Festival.', 380, 330, 520, 16, '#4a4030', 23);
   text(ctx, 'Plant · Water · Harvest · Sell · Repeat', 640, 448, 16, INK, 'bold', 'center');
   text(ctx, 'Mouse to work the beds · 1-7 seeds · W water · H harvest', 640, 474, 13, '#6b5a3a', 'normal', 'center');
   ctx.fillStyle = GREEN;
