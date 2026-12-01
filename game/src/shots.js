@@ -143,6 +143,16 @@ export function stageShot(name, seed = 7) {
       },
     };
   }
+  if (name === 'over') {
+    // Two full years of tending, then the garden-is-yours screen.
+    for (let i = 0; i < 56; i += 1) {
+      autopilotDay(game);
+      advanceDay(game);
+      if (game.over) break;
+    }
+    ui.screen = 'over';
+    return { game, ui };
+  }
   // Default: cover — a rich summer garden on Summer Day 4.
   runDays(game, 7); // spring
   buyUpgrade(game, 'fourthBed');

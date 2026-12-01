@@ -57,10 +57,11 @@ if (shotName) {
   const staged = stageShot(shotName, shotSeed);
   game = staged.game;
   ui = staged.ui;
-  ui.screen = shotName === 'night' ? 'summary' : 'play';
+  ui.screen = shotName === 'night' ? 'summary' : (shotName === 'over' ? 'over' : 'play');
   if (staged.summary) summary = staged.summary;
   drawGame(ctx, game, ui, 1200);
   if (ui.screen === 'summary') drawDaySummary(ctx, game, summary);
+  if (ui.screen === 'over') drawGameOver(ctx, game);
 } else {
   game = newGame(20261202);
   ui = freshUi();
